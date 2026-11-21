@@ -1,0 +1,7 @@
+SUCCINCT EXTRACTION POINTS
+- Extract Authors, title and year of publication.
+- Extract technical challenges and limitations of the HIL setup.
+- Extract the physical modeling core equations and algorithms.
+- Extract key features used for grid modeling for X in the loop validation.
+- Extract X IN the loop architecture, name of platform/architecture eg RTDS, dSpace etc and engineering objective (eg flexibility, frequency stability, voltage stability, transient stability)
+- Extract flexibility and stability metrics.

@@ -1,0 +1,15 @@
+# EXTRACT AUTHORS---TITLE---JOURNAL NAME -- Question: Intervention empirically tested and validated? , EXTRACT PICOS, Challenges in modeling, Methodological/research gap?
+
+
+PICOS framework for data extraction
+
+X-in-the-Loop and Physical Modeling of Flexibility and Stability in High-Renewable Grids: A Systematic Review
+
+
+Element	Data to extract
+
+P: Population / Problem	=> Power systems with high renewable penetration and associated flexibility and stability challenges.
+I: Intervention	=> X-in-the-Loop (XiL) approaches, including SIL, PIL, HIL, CHIL and PHIL.
+C: Comparison	=> Alternative XiL configurations, control strategies, simulation-based approaches, reference models, or baseline system performance.
+O: Outcomes	=> Flexibility assessment, stability performance, dynamic response, real-time performance, model fidelity, and experimental validation results.
+S: Study design	=> SIL simulations, real-time simulations, controller or processor testing, HIL/PHIL experiments, and laboratory or field validation involving XiL configurations.

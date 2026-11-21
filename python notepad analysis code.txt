@@ -1,0 +1,39 @@
+from pathlib import Path
+import re, pandas as pd
+s=Path('/mnt/data/EXTRACTIONS.txt').read_text(errors='ignore')
+parts=[p.strip() for p in re.split(r'(?m)^-{10,}\s*$',s) if p.strip()]
+len(parts)
+
+#---------------------------------
+
+platform_patterns={
+'OPAL-RT':r'OPAL[\s\-–]?RT|RT[\s\-–]?LAB',
+'RTDS':r'\bRTDS\b|RTDS Technologies',
+'Typhoon HIL':r'Typhoon\s*HIL|Typhoon\s*602|Typhoon\s*604|Typhoon\s*606',
+'Speedgoat':r'Speedgoat'
+}
+rows=[]
+for i,p in enumerate(parts,1):
+    title=''
+    m=re.search(r'—\s*["“](.*?)["”]\s*—',p,re.S)
+    if m:title=m.group(1).replace('\n',' ')
+    else:
+        m=re.search(r'\*\*Title\*\*[:\s]*(.*)',p)
+        if m:title=m.group(1).split('\n')[0]
+    plats=[k for k,v in platform_patterns.items() if re.search(v,p,re.I)]
+    rows.append((i,title,plats,p))
+[(k,sum(k in r[2] for r in rows)) for k in platform_patterns]
+
+#-------------------------------------------
+
+freq=re.compile(r'frequency|inertia|low.inertia|oscillation|load.frequency|frequency.response',re.I)
+for i,t,pl,p in rows:
+    if pl and freq.search(p):
+        print(i, pl, t[:150])
+
+
+#-------------------------------
+
+d=df[df.title.ne('')].drop_duplicates('title')
+for k in platform_patterns:
+ print(k, sum(d.platforms.apply(lambda x:k in x)))

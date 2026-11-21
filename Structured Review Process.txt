@@ -1,0 +1,82 @@
+Reading 200 papers won’t help you.
+
+Not if you’re reading them wrong.
+
+PhDs who finish fast treat the literature review like an experiment.
+The ones who struggle treat it like homework.
+I've experienced this with my best students.
+
+Most students do the same thing:
+
+Google Scholar.
+A few keywords.
+Download everything.
+
+Three months later:
+
+• 200 PDFs. 
+• No thesis. 
+• A folder called To Read that quietly ruins your weekends.
+
+The fix is a simple system.
+Not more effort.
+
+Here’s the 5-step protocol.
+
+1) Lock the question before you read
+
+Use a structure (PICO or SPIDER).
+Write inclusion rules in plain English: 
+→ empirical only 
+→ after 2015 
+→ English 
+
+Register the plan (OSF / PROSPERO) before your bias shows up.
+
+2) Build one search string you can defend
+
+Stop typing vibes into databases. 
+Use Boolean on purpose: 
+AND = narrow 
+OR = expand 
+
+Run the same string in Scopus + Web of Science. 
+
+If it only works in one place, your coverage has holes.
+
+3) Use citations to separate famous from foundational
+
+Sort by Global Citation Score to see what the field rewards.
+
+Then check Local Citation Score (Bibliometrix / HistCite): 
+→ high local = load-bearing paper for your niche 
+→ high global + low local = popular, maybe irrelevant
+
+4) Build a concept matrix (this is the whole game) 
+
+Rows = papers. 
+Columns = concepts.
+
+When you write, read down the column.
+You’re now writing about ideas.
+Not summarizing authors.
+
+This single twist turns book reports into publishable reviews.
+
+5) Report like you respect the reader
+
+Use PRISMA (and the checklist)
+
+Show the flow: found → screened → excluded → kept. 
+Say what you missed. 
+
+Transparency beats fake perfection.
+A literature review isn’t reading stuff.
+
+It’s a repeatable skill.
+
+If you learn the steps, you finish in months.
+If you don’t, you'll still be collecting PDFs next year.
+
+Pick one step.
+Apply it today.

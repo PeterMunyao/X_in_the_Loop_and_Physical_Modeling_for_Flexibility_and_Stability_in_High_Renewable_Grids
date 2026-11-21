@@ -1,0 +1,32 @@
+1. SCOPUS 
+
+TITLE-ABS-KEY(
+  ("X-in-the-loop" OR "X in the loop" OR "in-the-loop" OR "in the loop"
+   OR "software-in-the-loop" OR "software in the loop"
+   OR "hardware-in-the-loop" OR "hardware in the loop"
+   OR "power-hardware-in-the-loop" OR "power hardware in the loop"
+   OR "controller-in-the-loop" OR "controller hardware-in-the-loop"
+   OR "processor-in-the-loop")
+  AND
+  ("power system*" OR "electric* grid*" OR microgrid*
+   OR "smart grid*" OR "energy system*")
+  AND
+  (renewable* OR "renewable energy" OR "variable renewable*"
+   OR photovoltaic* OR "solar PV" OR wind*
+   OR "distributed energy resource*")
+  AND
+  (flexib* OR stabil* OR "grid stability"
+   OR "power system stability" OR "frequency stability"
+   OR "voltage stability" OR "transient stability"
+   OR "dynamic stability" OR "low inertia")
+)
+
+
+# FINAL SEARCH STRING IN SCOPUS
+
+TITLE-ABS-KEY ( ( "X-in-the-loop" OR "X in the loop" OR "in-the-loop" OR "in the loop" OR "software-in-the-loop" OR "software in the loop" OR "hardware-in-the-loop" OR "hardware in the loop" OR "power-hardware-in-the-loop" OR "power hardware in the loop" OR "controller-in-the-loop" OR "controller hardware-in-the-loop" OR "processor-in-the-loop" ) AND ( "power system*" OR "electric* grid*" OR microgrid* OR "smart grid*" OR "energy system*" ) AND ( renewable* OR "renewable energy" OR "variable renewable*" OR photovoltaic* OR "solar PV" OR wind* OR "distributed energy resource*" ) AND ( flexib* OR stabil* OR "grid stability" OR "power system stability" OR "frequency stability" OR "voltage stability" OR "transient stability" OR "dynamic stability" OR "low inertia" ) ) AND ( EXCLUDE ( LANGUAGE , "Chinese" ) OR EXCLUDE ( LANGUAGE , "French" ) OR EXCLUDE ( LANGUAGE , "Japanese" ) OR EXCLUDE ( LANGUAGE , "Korean" ) ) AND ( EXCLUDE ( SRCTYPE , "p" ) ) AND ( EXCLUDE ( PUBSTAGE , "aip" ) ) AND ( EXCLUDE ( DOCTYPE , "cp" ) ) AND PUBYEAR > 2023 AND PUBYEAR < 2027
+
+
+2. Web of Science (WoS)
+
+( ("X-in-the-loop" OR "X in the loop" OR "in-the-loop" OR "in the loop" OR "software-in-the-loop" OR "software in the loop" OR "hardware-in-the-loop" OR "hardware in the loop" OR "power-hardware-in-the-loop" OR "power hardware in the loop" OR "controller-in-the-loop" OR "controller hardware-in-the-loop" OR "processor-in-the-loop") AND ("power system*" OR "electric* grid*" OR microgrid* OR "smart grid*" OR "energy system*") AND (renewable* OR "renewable energy" OR "variable renewable*" OR photovoltaic* OR "solar PV" OR wind* OR "distributed energy resource*") AND (flexib* OR stabil* OR "grid stability" OR "power system stability" OR "frequency stability" OR "voltage stability" OR "transient stability" OR "dynamic stability" OR "low inertia") )
