@@ -1,0 +1,109 @@
+REFERENCE ALL FINDINGS
+
+Review objectives, rationale and significance
+
+
+The objective of this review is to critically examine the application of X-in-the-Loop (XIL) techniques for validating operational flexibility and dynamic stability in modern power systems. To achieve this, the review pursues five specific objectives:
+
+1. Identify publication trends and research characteristics in XIL-based power-system validation. This establishes how the research field has evolved, highlights dominant themes and emerging directions, and reveals areas requiring further investigation.
+
+2. Examine the physical models, mathematical formulations and control algorithms employed in XIL studies. Understanding these approaches is essential for assessing how power-system behaviour and control strategies are represented, and how modelling choices influence validation accuracy and reliability.
+
+3. Analyse XIL architectures, experimental platforms and grid-modelling capabilities. This provides insight into the configurations, hardware platforms and power-system scenarios used, helping establish their suitability for validating increasingly complex and realistic grid conditions.
+
+4. Evaluate the objectives and performance metrics used to assess operational flexibility and system stability. This clarifies how effectively existing studies quantify system adaptability, dynamic response and stability under variable renewable generation and changing operating conditions, while identifying inconsistencies or gaps in evaluation practices.
+
+5. Identify the technical challenges, limitations and research gaps associated with XIL-based validation. Examining issues such as computational constraints, hardware integration, communication delays, model fidelity and scalability is important for guiding the development of more accurate, reliable and scalable validation frameworks.
+
+------------------------------------------------------------
+
+
+Research question	Main finding, with examples
+RQ1: Publication trends	Growing research interest in real-time validation of renewable-energy integration, converter control and grid stability, particularly in 2025–2026. For example: studies address PV and wind integration, grid-forming inverters, energy storage, EV charging and microgrid frequency regulation.
+RQ2: Physical models and algorithms	Extensive use of state-space, dq-axis, electromagnetic, electromechanical and optimization models, supported by conventional, adaptive and AI-based algorithms. For example: state-space models, battery equivalent circuits and impedance models are combined with PI/PID, model predictive control (MPC), sliding-mode control, particle swarm optimization (PSO), fuzzy logic and deep reinforcement learning (DRL).
+RQ3: XIL architectures and platforms	CHIL and HIL are prominent, with OPAL-RT, Typhoon HIL, RTDS, StarSim and FPGA-based platforms frequently represented. For example: OPAL-RT OP5600 is used with a TI TMS320F28335 DSP for DFIG converter validation, while StarSim HIL is used to test adaptive virtual-inertia control in PV-storage systems.
+RQ4: Flexibility and stability	Flexibility is assessed through adaptability, resource coordination and response capability, while stability is evaluated through frequency, voltage, transient and power-quality metrics. For example: flexibility is demonstrated through adaptive virtual inertia, coordinated PV-storage control and renewable-power tracking. Stability is measured using frequency overshoot, damping ratio, settling time, voltage deviation, current limits and total harmonic distortion (THD).
+RQ5: Technical challenges	Computational limitations, hardware synchronization, communication delays, model simplification, scalability and limited physical experimentation remain significant challenges. For example: real-time optimization may exceed converter control periods; OPAL-RT-to-DSP interfaces require careful analogue scaling; and some studies rely on aggregated EV models or reduced-scale HIL platforms rather than full-scale physical systems.
+
+
+--------------------------------------------------------
+
+1. Software environments identified
+The table ranks the environments by the number of distinct studies in which they appear. Each software environment is counted only once per study, even if mentioned repeatedly.
+Software environment	Studies	% of 228
+MATLAB / Simulink	100	43.9%
+RT-LAB	              45	19.7%
+TyphoonTest / Typhoon software	30	13.2%
+RSCAD	              15	6.6%
+StarSim HIL	      10	4.4%
+PLECS	              10	4.4%
+PSCAD / EMTDC	       9	3.9%
+Python	                7	3.1%
+dSPACE ControlDesk / RTI / RTW	7	3.1%
+LabVIEW	                3	1.3%
+DIgSILENT PowerFactory	4	1.8%
+OpenDSS  	        2	0.9%
+PSIM	                1	0.4%
+OpenFAST	        1	0.4%
+
+----------------------------------
+
+1. Platform use by publication year
+
+Number of distinct study entries reporting each platform.
+Platform	2024	2025	2026	Total
+OPAL-RT	      13	30	31	74
+RTDS	       6	17	11	34
+Typhoon HIL	7	17	6	30
+dSPACE	       6	16	5	27
+StarSim	       1	6	4	11
+NI PXI / PXIe	3	1	4	8
+PLECS RT Box	2	3	3	8
+Speedgoat	0	5	2	7
+Imperix	       1	0	3	4
+ModelingTech MT-series	1	3	10	14
+
+
+#######*************************************************########
+
+2. Important observations
+
+- OPAL-RT remains the most frequently reported platform, appearing in 74 entries across 2024–2026.
+- RTDS and Typhoon HIL are the next most frequently reported platforms, with 34 and 30 entries, respectively.
+- dSPACE appears in 27 entries, with most of its reported use occurring in 2025.
+- ModelingTech MT-series has 14 entries in this matching pass, rather than the 9 in your original table. This includes MT-series simulator variants, including MT8020, MT6016 and MT6060.
+- PLECS RT Box has 8 exact platform matches. Generic references to an RT Box should not automatically be counted as PLECS RT Box.
+
+----------------------------------------------------------------
+
+Platform frequency across 238 study entries
+
+Platform / hardware	Studies	Percentage
+OPAL-RT	      75	31.5%
+RTDS	      34	14.3%
+Typhoon HIL	30	12.6%
+dSPACE	      27	11.3%
+StarSim	      11	4.6%
+NI PXI / PXIe	8	3.4%
+PLECS RT Box	8	3.4%
+Speedgoat	7	2.9%
+Imperix	       4	1.7%
+
+Important interpretation: These categories are not mutually exclusive. A study that uses both OPAL-RT and dSPACE contributes one count to each platform. Therefore, the percentages should not be expected to add up to 100%.
+
+-------------------------------------------------------------------------
+UPDATED IN LATEX (OVERLEAF)
+
+OLD TEXT BELOW:
+
+Research gap	Evidence and explanation	Potential research direction
+Limited physical power-stage validation	Some CHIL studies implement physical controllers but emulate the power converters, network, or other physical processes entirely in software.	Increase PHIL validation and investigate the differences between controller-level and power-hardware-level experimental results.
+Limited scalability of experimental testbeds	Laboratory equipment is constrained by converter ratings, amplifier capacity, hardware cost, and the complexity of expanding the number of connected devices.	Develop modular, scalable testbeds capable of representing larger networks and multiple interacting inverter-based resources.
+Communication delays and real-time synchronisation	Communication latency, packet dropouts, data exchange, and real-time synchronisation can affect control performance and experimental accuracy.	Investigate communication-aware control and quantify the effects of latency, packet loss, and synchronisation errors.
+Insufficient investigation of complex grid disturbances	Some studies focus on step changes or symmetrical faults, while unbalanced faults, harmonics, and interactions between different disturbances receive less attention.	Extend experimental validation to asymmetrical faults, combined disturbances, harmonics, and more realistic operating conditions.
+Limited multi-converter and system-level interaction studies	Some experimental studies validate only one or a small number of converters, leaving interactions among multiple DERs and control strategies insufficiently examined.	Investigate coordinated multi-inverter operation and interactions across converter-dominated networks.
+Trade-offs between stability and dynamic performance	Control strategies can improve damping or stability margins but may introduce compromises in response speed, computational requirements, or operating flexibility.	Establish systematic tuning and optimisation methods that consider stability, dynamic performance, and operational constraints together.
+Limited real-world and long-duration validation	Laboratory experiments do not always capture the variability, uncertainty, and operating complexity of actual electricity networks.	Combine HIL/PHIL testing with field trials, digital twins, and longer-term monitoring.
+Incomplete assessment of renewable-resource and storage coordination	Some studies focus on individual control devices or resources rather than coordinated system-level flexibility.	Investigate the joint contribution of PV, batteries, flexible loads, electrolysers, and grid-forming converters to system flexibility.
+
+-----------------------------------------------------------------------------------------------------------------
