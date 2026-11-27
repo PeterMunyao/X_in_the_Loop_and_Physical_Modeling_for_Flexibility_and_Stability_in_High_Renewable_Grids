@@ -1,6 +1,5 @@
 
-To achieve the objectives of this review, the following re-
-search questions are formulated:
+To achieve the objectives of this review, the following research questions are formulated:
 
 1. How has research on HIL/XiL-based power-system vali-
 dation evolved, and what are its key publication trends and
