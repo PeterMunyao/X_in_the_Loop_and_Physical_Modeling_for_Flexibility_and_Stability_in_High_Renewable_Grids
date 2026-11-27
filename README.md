@@ -10,4 +10,4 @@ characteristics?
 
 7. What metrics and performance indicators are used to assess operational flexibility and dynamic stability in XiL-based power-system validation?
 
-9. What technical challenges and limitations affect HIL/XiL implementation, particularly in real-time simulation, computational performance, interface delays, model accuracyand hardware integration?
+9. What technical challenges and limitations affect HIL/XiL implementation, particularly in real-time simulation, computational performance, interface delays, model accuracy and hardware integration?
